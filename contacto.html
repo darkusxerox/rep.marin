@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try { document.documentElement.dataset.tema = localStorage.getItem('temaMarin') || 'claro'; } catch (_) { }</script>
+    <title>Contacto y ubicación | Repuestos y Servicios Marín</title>
+    <link rel="icon" href="imagenes/logo.ico">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div>📞 WhatsApp y Llamadas: <a href="https://wa.me/50764211399">+507 6421-1399</a> | ✉️ <a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div>
+        <div>🕒 Lun-Vie 8:30 AM - 6:00 PM | Sáb 9:00 AM - 5:00 PM | 📍 La Chorrera, Panamá Oeste</div>
+    </div>
+    <header class="site-header"><a class="logo" href="index.html"><video class="logo-video" autoplay loop muted
+                playsinline disablePictureInPicture>
+                <source src="imagenes/logo.mp4" type="video/mp4">
+            </video>
+            <div><strong>Repuestos y Servicios Marín</strong><small>Línea Blanca, Repuestos y Ferretería</small></div>
+        </a>
+        <form class="buscador-global" id="buscadorGlobal"><input name="buscar" type="search"
+                placeholder="Buscar por nombre, marca o código"><button type="submit">⌕</button></form>
+        <div class="header-actions"><button id="btnPerfilUsuario" type="button">👤 <span>Iniciar
+                    sesión</span></button><a href="productos.html#favoritos">♡ <span>Favoritos</span></a><a
+                class="cart-pill" href="carrito.html">🛒 <span>Carrito</span><b id="contadorCarrito">0</b></a></div>
+    </header>
+    <nav class="main-nav"><a href="index.html">Inicio</a><a href="productos.html">Catálogo</a><a class="admin-link"
+            href="#inventario">Inventario</a><a href="carrito.html">Mi Carrito</a><a class="activo"
+            href="contacto.html">Contacto y Ubicación</a></nav>
+    <main class="contenedor contact-page">
+        <section class="sucursal-contacto" aria-labelledby="titulo-sucursal">
+            <p class="eyebrow">Estamos cerca de ti</p>
+            <h1 id="titulo-sucursal">Sucursal La Chorrera</h1>
+            <div class="recurso-con-esqueleto recurso-foto-sucursal">
+                <img class="foto-sucursal" src="imagenes/local.webp" decoding="async"
+                    alt="Fachada de Repuestos y Servicios Marín en La Chorrera">
+            </div>
+
+            <div class="panel-contacto-comercial">
+                <article class="tarjeta-contacto">
+                    <span class="contacto-icono" aria-hidden="true">
+                        <svg class="icon-ui" data-icono-local="horario" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8"></circle><path d="M12 7v5l3 2"></path></svg>
+                    </span>
+                    <div>
+                        <h2>Horario de atención</h2>
+                        <p>Lun-Vie 8:30 AM - 6:00 PM<br>Sáb 9:00 AM - 5:00 PM</p>
+                    </div>
+                </article>
+                <article class="tarjeta-contacto">
+                    <span class="contacto-icono" aria-hidden="true">
+                        <svg class="icon-ui" data-icono-local="ubicacion" viewBox="0 0 24 24" focusable="false"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+                    </span>
+                    <div>
+                        <h2>Dirección</h2>
+                        <p>19 B Nte. 355-7, Ave. Las Américas, Calle Santa Rita, diagonal a la Lotería Nacional, La Chorrera, Panamá Oeste.</p>
+                    </div>
+                </article>
+                <article class="tarjeta-contacto">
+                    <span class="contacto-icono" aria-hidden="true">
+                        <svg class="icon-ui" data-icono-local="whatsapp" viewBox="0 0 24 24" focusable="false"><path d="M7.5 3.5 5.7 5.3c-.7.7-.9 1.8-.4 2.7 2 4.3 5.7 8 10 10 .9.4 2 .3 2.7-.4l1.8-1.8-3.1-3.1-1.6 1a11 11 0 0 1-4.9-4.9l1-1.6L7.5 3.5Z"></path></svg>
+                    </span>
+                    <div class="contenido-contacto contenido-whatsapp">
+                        <h2>WhatsApp y celular</h2>
+                        <p><a href="tel:+50764211399">+507 6421-1399</a></p>
+                        <a class="boton boton-whatsapp" href="https://wa.me/50764211399" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+                    </div>
+                </article>
+                <article class="tarjeta-contacto">
+                    <span class="contacto-icono" aria-hidden="true">
+                        <svg class="icon-ui" data-icono-local="correo" viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+                    </span>
+                    <div>
+                        <h2>Correo electrónico</h2>
+                        <p><a href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="ubicacion" class="mapa mapa-sucursal" aria-labelledby="titulo-mapa">
+            <div class="mapa-intro">
+                <h2 id="titulo-mapa">Ubicación en el mapa</h2>
+                <p>Encuentra nuestra sucursal en La Chorrera, Panamá Oeste, y visítanos para conocer nuestra variedad de repuestos y productos.</p>
+                <a class="boton" href="https://maps.app.goo.gl/EkPD5nxQ7MdExwkx9" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+            <div class="recurso-con-esqueleto recurso-mapa">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d246.3740070888262!2d-79.78008733355122!3d8.881068398377622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0x8fac982dc516e76d%3A0x34b99844e07801a0!2s19%20B%20Nte.%20355-7%2C%20La%20Chorrera%2C%20Panam%C3%A1!3m2!1d8.881144599999999!2d-79.7800409!4m5!1s0x8fac994e4350731f%3A0x828aa513b7175006!2sRepuestos%20y%20Servicios%20Marin%2C%20Autop.%20Panam%C3%A1%20-%20La%20Chorrera%2C%20La%20Chorrera%2C%20Provincia%20de%20Panam%C3%A1%20Oeste!3m2!1d8.8811388!2d-79.7799919!5e0!3m2!1ses-419!2spa!4v1795549020337!5m2!1ses-419!2spa"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Repuestos y Servicios Marín</strong>
+            <p>19 B Nte. 355-7, La Chorrera, Panamá Oeste</p>
+        </div>
+        <div><a href="https://wa.me/50764211399">WhatsApp: +507 6421-1399</a><a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div><small>© 2026 Repuestos y Servicios
+            Marín</small>
+    </footer>
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>

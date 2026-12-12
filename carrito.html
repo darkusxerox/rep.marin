@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try { document.documentElement.dataset.tema = localStorage.getItem('temaMarin') || 'claro'; } catch (_) { }</script>
+    <title>Mi Carrito | Repuestos y Servicios Marín</title>
+    <link rel="icon" href="imagenes/logo.ico">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div>📞 WhatsApp y Llamadas: <a href="https://wa.me/50764211399">+507 6421-1399</a> | ✉️ <a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div>
+        <div>🕒 Lun-Vie 8:30 AM - 6:00 PM | Sáb 9:00 AM - 5:00 PM | 📍 La Chorrera, Panamá Oeste</div>
+    </div>
+    <header class="site-header"><a class="logo" href="index.html"><video class="logo-video" autoplay loop muted
+                playsinline disablePictureInPicture>
+                <source src="imagenes/logo.mp4" type="video/mp4">
+            </video>
+            <div><strong>Repuestos y Servicios Marín</strong><small>Línea Blanca, Repuestos y Ferretería</small></div>
+        </a>
+        <form class="buscador-global" id="buscadorGlobal"><input name="buscar" type="search"
+                placeholder="Buscar por nombre, marca o código" aria-label="Buscar productos"><button type="submit" aria-label="Buscar">⌕</button></form>
+        <div class="header-actions"><button id="btnPerfilUsuario" type="button">👤 <span>Iniciar
+                    sesión</span></button><a href="productos.html#favoritos">♡ <span>Favoritos</span></a><a
+                class="cart-pill" href="carrito.html">🛒 <span>Carrito</span><b id="contadorCarrito">0</b></a></div>
+    </header>
+    <nav class="main-nav"><a href="index.html">Inicio</a><a href="productos.html">Catálogo</a><a class="admin-link"
+            href="#inventario">Inventario</a><a class="activo" href="carrito.html">Mi Carrito</a><a
+            href="contacto.html">Contacto y Ubicación</a></nav>
+    <main class="contenedor checkout-pagina" id="checkout">
+        <nav class="checkout-progreso checkout-stepper" aria-label="Etapas de la compra">
+            <span class="checkout-stepper-glider" aria-hidden="true"></span>
+            <button type="button" class="activo" data-paso="1" aria-current="step"><span class="checkout-stepper-indicador"><span class="checkout-stepper-numero">1</span><svg class="checkout-stepper-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></span><b>Mi carrito</b></button>
+            <button type="button" data-paso="2" disabled><span class="checkout-stepper-indicador"><span class="checkout-stepper-numero">2</span><svg class="checkout-stepper-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></span><b>Datos</b></button>
+            <button type="button" data-paso="3" disabled><span class="checkout-stepper-indicador"><span class="checkout-stepper-numero">3</span><svg class="checkout-stepper-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></span><b>Entrega</b></button>
+            <button type="button" data-paso="4" disabled><span class="checkout-stepper-indicador"><span class="checkout-stepper-numero">4</span><svg class="checkout-stepper-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></span><b>Pago</b></button>
+            <button type="button" data-paso="5" disabled><span class="checkout-stepper-indicador"><span class="checkout-stepper-numero">5</span><svg class="checkout-stepper-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></span><b>Confirmación</b></button>
+        </nav>
+        </div>
+        <section class="checkout-etapa" data-checkout-stage="1">
+            <p class="eyebrow">Tu selección</p>
+            <h1>Mi carrito</h1>
+            <div id="carritoContenido"></div>
+            <div class="resumen">
+            <h2>Total: B/. <span id="totalCarrito">0.00</span></h2><button id="vaciarCarrito" type="button"
+                class="boton-danger">Vaciar carrito</button><a href="https://wa.me/50764211399" class="boton">Solicitar
+                por WhatsApp</a>
+                <button id="continuarCompra" type="button" class="boton">Continuar compra</button>
+            </div>
+        </section>
+        <section class="checkout-section" data-checkout-stage="2" hidden>
+            <p class="eyebrow">Paso 2 de 5</p><h2>Datos del cliente</h2>
+            <form id="formularioCompra" novalidate>
+                <section class="checkout-form-stage" data-form-stage="2"><label>Nombre completo<input name="nombre" required></label><label>Cédula / ID<input name="cedula" required></label><label>Correo electrónico<input name="correo" type="email" required></label><label>Teléfono<input name="telefono" type="tel" required></label><div class="checkout-acciones"><button type="button" data-checkout-back="1" class="boton-secundario">Volver al carrito</button><button type="button" data-checkout-next="3" class="boton">Continuar con la entrega</button></div></section>
+                <section class="checkout-form-stage" data-form-stage="3" hidden><p class="eyebrow">Paso 3 de 5</p><h2>Método de entrega</h2><label>Tipo de entrega<select name="entrega" required><option value="">Seleccione una opción</option><option>Retiro en sucursal La Chorrera</option><option>Envío a domicilio</option></select></label><aside class="retiro-sucursal" hidden><strong>Retiro en sucursal La Chorrera</strong><p>Lun-Vie 8:30 AM - 6:00 PM · Sáb 9:00 AM - 5:00 PM. Podrás consultar la ubicación al finalizar tu pedido.</p></aside><label id="campoDireccion">Dirección de entrega<textarea name="direccion"></textarea></label><div class="checkout-acciones"><button type="button" data-checkout-back="2" class="boton-secundario">Volver a datos</button><button type="button" data-checkout-next="4" class="boton">Continuar con el pago</button></div></section>
+                <section class="checkout-form-stage" data-form-stage="4" hidden><p class="eyebrow">Paso 4 de 5</p><h2>Método de pago</h2><select name="metodo" class="metodo-pago-valor" aria-hidden="true" tabindex="-1"><option value=""></option><option>VISA</option><option>Mastercard</option><option>Transferencia Bancaria</option><option>Yappy</option><option>PayPal</option><option>Pago Contra Entrega</option></select><fieldset class="payment-grid"><legend>Selecciona un método de pago</legend><label class="payment-card" data-payment="visa"><input type="radio" name="metodoVisual" value="VISA" required><img src="imagenes/pagos/visa.svg" alt="VISA"><span>VISA</span></label><label class="payment-card" data-payment="mastercard"><input type="radio" name="metodoVisual" value="Mastercard"><img src="imagenes/pagos/mastercard.svg" alt="Mastercard"><span>Mastercard</span></label><label class="payment-card" data-payment="transferencia"><input type="radio" name="metodoVisual" value="Transferencia Bancaria"><img src="imagenes/pagos/transferencia.webp" alt="Transferencia bancaria"><span>Transferencia bancaria</span></label><label class="payment-card" data-payment="yappy"><input type="radio" name="metodoVisual" value="Yappy"><img src="imagenes/pagos/yappy.webp" alt="Yappy"><span>Yappy</span></label><label class="payment-card" data-payment="paypal"><input type="radio" name="metodoVisual" value="PayPal"><img src="imagenes/pagos/paypal.svg" alt="PayPal"><span>PayPal</span></label><label class="payment-card" data-payment="contra-entrega"><input type="radio" name="metodoVisual" value="Pago Contra Entrega"><img src="imagenes/pagos/contra-entrega.webp" alt="Pago contra entrega"><span>Pago contra entrega</span></label></fieldset><label id="campoReferencia" hidden>N° de comprobante / referencia de pago<input name="referencia" maxlength="80" placeholder="Ej. número de transferencia" disabled></label><label class="opcion-whatsapp"><input name="enviarWhatsApp" type="checkbox"> Abrir el recibo por WhatsApp al finalizar</label><aside id="resumenCheckout" class="resumen-checkout" aria-live="polite"></aside><div class="checkout-acciones"><button type="button" data-checkout-back="3" class="boton-secundario">Volver a entrega</button><button type="submit" class="boton">Confirmar compra</button></div></section>
+            </form>
+            <div id="paypal-button-container" hidden aria-live="polite"></div>
+        </section>
+        <section class="checkout-section checkout-confirmacion" data-checkout-stage="5" hidden><p class="eyebrow">Paso 5 de 5</p><h2>Confirmación y facturación</h2><div id="mensajeCompra" aria-live="polite"></div></section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Repuestos y Servicios Marín</strong>
+            <p>La Chorrera, Panamá Oeste</p>
+        </div>
+        <div><a href="https://wa.me/50764211399">WhatsApp: +507 6421-1399</a><a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div><small>© 2026 Repuestos y Servicios
+            Marín</small>
+    </footer>
+    <!-- PayPal permanece en Sandbox; no procesa cobros reales. -->
+    <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
+    <script src="librerias/jspdf.umd.min.js"></script>
+    <script src="librerias/jspdf.plugin.autotable.min.js"></script>
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>

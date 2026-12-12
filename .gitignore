@@ -1,0 +1,30 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporales, diagnósticos y automatización local
+*.tmp
+*.temp
+*.log
+tmp/
+temp/
+marin-cdp-tests/
+prueba-cdp.js
+prueba-pdf.js
+chrome-profile*/
+
+# Evidencias y documentos que pueden contener datos personales
+documentacion_semestral/capturas/
+documentacion_semestral/**/*.pdf
+Factura_*.pdf
+*.local
+*.env
+!.env.example
+
+# Copias locales y archivos de Office de trabajo
+~$*
+*.bak
+*.backup

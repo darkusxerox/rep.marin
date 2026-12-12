@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try { document.documentElement.dataset.tema = localStorage.getItem('temaMarin') || 'claro'; } catch (_) { }</script>
+    <title>Inventario | Repuestos y Servicios Marín</title>
+    <link rel="icon" href="imagenes/logo.ico">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div>📞 WhatsApp y Llamadas: +507 6421-1399 | ✉️ rep.marin70@gmail.com</div>
+        <div>📍 La Chorrera, Panamá Oeste</div>
+    </div>
+    <header class="site-header"><a class="logo" href="index.html"><video class="logo-video" autoplay loop muted
+                playsinline>
+                <source src="imagenes/logo.mp4" type="video/mp4">
+            </video>
+            <div><strong>Repuestos y Servicios Marín</strong><small>Línea Blanca, Repuestos y Ferretería</small></div>
+        </a>
+        <form class="buscador-global" id="buscadorGlobal"><input name="buscar" type="search"
+                placeholder="Buscar por nombre, marca o código" aria-label="Buscar productos"><button type="submit" aria-label="Buscar">⌕</button></form>
+        <div class="header-actions"><button id="btnPerfilUsuario" type="button">👤 <span>Iniciar
+                    sesión</span></button><a href="productos.html#favoritos">♡ <span>Favoritos</span></a><a
+                class="cart-pill" href="carrito.html">🛒 <span>Carrito</span><b id="contadorCarrito">0</b></a></div>
+    </header>
+    <nav class="main-nav"><a href="index.html">Inicio</a><a href="productos.html">Catálogo</a><a
+            class="admin-link activo" href="inventario.html">Inventario</a><a href="carrito.html">Mi Carrito</a><a
+            href="contacto.html">Contacto y Ubicación</a></nav>
+    <main class="contenedor admin-contenedor">
+        <section id="dashboardAdministrativo" aria-live="polite"></section>
+        <div id="inventarioApp" aria-live="polite"></div>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Repuestos y Servicios Marín</strong>
+            <p>19 B Nte. 355-7, La Chorrera, Panamá Oeste</p>
+        </div>
+        <div><a href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div><small>© 2026 Repuestos y Servicios
+            Marín</small>
+    </footer>
+    <script src="js/funciones.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

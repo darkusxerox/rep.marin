@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>try { document.documentElement.dataset.tema = localStorage.getItem("temaMarin") || "claro"; } catch (_) {}</script>
+  <title>Cuenta | Repuestos y Servicios Marín</title>
+  <link rel="icon" href="imagenes/logo.ico">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/cuenta.css">
+</head>
+<body class="marin-auth-page">
+  <main class="marin-auth" aria-labelledby="tituloCuenta">
+    <a class="marin-auth-volver" href="index.html">← Volver a la tienda</a>
+    <section class="marin-auth-card" aria-live="polite">
+      <div class="marin-auth-bg marin-auth-bg-1" aria-hidden="true"></div>
+      <div class="marin-auth-bg marin-auth-bg-2" aria-hidden="true"></div>
+      <section class="marin-auth-form marin-auth-signin" aria-labelledby="tituloCuenta">
+        <div class="marin-auth-nav" role="tablist" aria-label="Acceso a la cuenta">
+          <button type="button" class="activo" data-auth-view="login" role="tab" aria-selected="true">Iniciar sesión</button>
+          <button type="button" data-auth-view="registro" role="tab" aria-selected="false">Registrarse</button>
+          <span class="marin-auth-active-bar" aria-hidden="true"></span>
+        </div>
+        <h1 id="tituloCuenta">Bienvenido</h1>
+        <p>Accede a tus listas y continúa tus compras.</p>
+        <form id="marinAuthLogin" novalidate>
+          <label>Correo electrónico<input name="email" type="email" autocomplete="email" required></label>
+          <label>Contraseña<span class="marin-auth-password"><input name="password" type="password" autocomplete="current-password" required><button type="button" class="marin-auth-password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">Mostrar</button></span></label>
+          <button type="submit">Iniciar sesión</button>
+        </form>
+        <p class="marin-auth-estado" aria-live="polite"></p>
+      </section>
+      <section class="marin-auth-form marin-auth-signup" aria-labelledby="tituloRegistro" hidden>
+        <div class="marin-auth-nav" aria-hidden="true"><span>Crear cuenta</span></div>
+        <h2 id="tituloRegistro">Regístrate</h2>
+        <p>Guarda tus favoritos y lista de deseos.</p>
+        <form id="marinAuthRegister" novalidate>
+          <label>Nombre completo<input name="nombre" autocomplete="name" maxlength="60" required></label>
+          <label>Correo electrónico<input name="email" type="email" autocomplete="email" required></label>
+          <label>Contraseña<span class="marin-auth-password"><input name="password" type="password" autocomplete="new-password" minlength="6" required><button type="button" class="marin-auth-password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">Mostrar</button></span></label>
+          <label>Confirmar contraseña<span class="marin-auth-password"><input name="confirmarPassword" type="password" autocomplete="new-password" minlength="6" required><button type="button" class="marin-auth-password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">Mostrar</button></span></label>
+          <button type="submit">Crear cuenta</button>
+        </form>
+        <p class="marin-auth-estado" aria-live="polite"></p>
+      </section>
+      <aside class="marin-auth-hero">
+        <div class="marin-auth-hero-inner">
+          <div class="marin-auth-logo-container"><video autoplay loop muted playsinline disablePictureInPicture aria-label="Logotipo animado de Repuestos y Servicios Marín"><source src="imagenes/logo.mp4" type="video/mp4"></video></div>
+          <div class="marin-auth-hero-login">
+            <h2>¿Eres nuevo?</h2><p>Crea una cuenta para guardar los productos que te interesan.</p>
+            <button type="button" data-auth-view="registro">Crear una cuenta</button>
+          </div>
+          <div class="marin-auth-hero-register" hidden>
+            <h2>¿Ya tienes cuenta?</h2><p>Inicia sesión para acceder a tus listas personales.</p>
+            <button type="button" data-auth-view="login">Iniciar sesión</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <script src="js/funciones.js"></script>
+  <script src="js/cuenta.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try { document.documentElement.dataset.tema = localStorage.getItem('temaMarin') || 'claro'; } catch (_) { }</script>
+    <title>Catálogo | Repuestos y Servicios Marín</title>
+    <link rel="icon" href="imagenes/logo.ico">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div>📞 WhatsApp y Llamadas: <a href="https://wa.me/50764211399">+507 6421-1399</a> | ✉️ <a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a></div>
+        <div>🕒 Lun-Vie 8:30 AM - 6:00 PM | Sáb 9:00 AM - 5:00 PM | 📍 La Chorrera, Panamá Oeste</div>
+    </div>
+    <header class="site-header"><a class="logo" href="index.html"><video class="logo-video" autoplay loop muted
+                playsinline disablePictureInPicture>
+                <source src="imagenes/logo.mp4" type="video/mp4">
+            </video>
+            <div><strong>Repuestos y Servicios Marín</strong><small>Línea Blanca, Repuestos y Ferretería</small></div>
+        </a>
+        <form class="buscador-global" id="buscadorGlobal"><input name="buscar" type="search"
+                placeholder="Buscar por nombre, marca o código" aria-label="Buscar productos"><button
+                type="submit" aria-label="Buscar">⌕</button></form>
+        <div class="header-actions"><button id="btnPerfilUsuario" type="button">👤 <span>Mi perfil</span></button><a
+                href="#favoritos">♡ <span>Favoritos</span></a><a class="cart-pill" href="carrito.html">🛒
+                <span>Carrito</span><b id="contadorCarrito">0</b></a></div>
+    </header>
+    <nav class="main-nav"><a href="index.html">Inicio</a><a class="activo" href="productos.html">Catálogo</a><a
+            class="admin-link" href="#inventario">Inventario</a><a href="carrito.html">Mi Carrito</a><a
+            href="contacto.html">Contacto y Ubicación</a></nav>
+    <main class="store-layout contenedor">
+        <aside class="sidebar-categorias">
+            <h2>Nuestras Categorías</h2><button data-categoria="todos" onclick="filtrarCategoria('todos')">Ver todo el
+                catálogo</button><button data-categoria="repuestos-refrigeradora"
+                onclick="filtrarCategoria('repuestos-refrigeradora')">Repuestos de Refrigeradoras</button><button
+                data-categoria="repuestos-estufa" onclick="filtrarCategoria('repuestos-estufa')">Repuestos de
+                Estufas</button><button data-categoria="repuestos-lavadora"
+                onclick="filtrarCategoria('repuestos-lavadora')">Repuestos de Lavadoras</button><button
+                data-categoria="repuestos-secadora" onclick="filtrarCategoria('repuestos-secadora')">Repuestos de
+                Secadoras</button><button data-categoria="ferreteria"
+                onclick="filtrarCategoria('ferreteria')">Ferretería</button><button data-categoria="equipos"
+                onclick="filtrarCategoria('equipos')">Equipos y Línea Blanca</button>
+        </aside>
+        <section class="catalog-content">
+            <p class="eyebrow">Inventario disponible</p>
+            <h1>Catálogo de repuestos y equipos</h1>
+            <div class="buscador"><input type="search" id="buscador"
+                    placeholder="Busca por producto, código de parte o código de barras" aria-label="Filtrar catálogo">
+            </div>
+            <div class="productos" id="listaProductos" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Repuestos y Servicios Marín</strong>
+            <p>19 B Nte. 355-7, Ave. Las Américas, Calle Santa Rita, diagonal a la Lotería Nacional, La Chorrera, Panamá
+                Oeste</p>
+        </div>
+        <div><a href="https://wa.me/50764211399">WhatsApp: +507 6421-1399</a><a
+                href="mailto:rep.marin70@gmail.com">rep.marin70@gmail.com</a><a
+                href="https://maps.app.goo.gl/EkPD5nxQ7MdExwkx9" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div><small>© 2026 Repuestos y Servicios Marín</small>
+    </footer>
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>
